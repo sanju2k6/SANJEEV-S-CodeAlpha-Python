@@ -1,0 +1,4 @@
+Stock Portfolio Summary
+AAPL - Quantity: 10, Value: ₹1800
+
+Total Investment Value: ₹1800
